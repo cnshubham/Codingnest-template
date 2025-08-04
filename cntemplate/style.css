@@ -1,0 +1,65 @@
+#template {
+  border: 2px solid white;
+  padding: 12px;
+}
+.header {
+  border: 2px solid yellow;
+  background-color: yellow;
+}
+h1 {
+  color: red;
+  font-size: 135px;
+  text-align: center;
+  font-weight: bolder;
+  margin-top: -1px;
+}
+h4 {
+  text-align: center;
+  font-size: 33px;
+  margin-top: -80px;
+}
+h5 {
+  text-align: center;
+  font-size: 28px;
+  margin-top: -25px;
+}
+.content {
+  border: 2px solid rgb(211, 53, 106);
+  margin: 12px;
+  background-color: rgb(211, 53, 106);
+  border-radius: 18px;
+  padding: 5px;
+}
+p {
+  text-indent: 25px;
+  color: white;
+  font-size: 80px;
+  font-weight: bolder;
+  margin: -0px;
+}
+#bca {
+  font-size: 70px;
+  padding: 5px;
+}
+h2 {
+  color: red;
+  font-size: 110px;
+  margin-top: -0px;
+  text-indent: 15px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+h3 {
+  text-align: center;
+  font-size: 50px;
+  margin-top: -55px;
+}
+.footer {
+  background-color: yellow;
+}
+#ft {
+  color: black;
+  font-size: 48px;
+  height: 130px;
+  padding: 5px;
+  text-align: center;
+}
